@@ -62,7 +62,14 @@ function Footer() {
 
   return (
     <footer className="footer">
-      {new Date().toLocaleTimeString()} :: {message}
+      <div className="order">
+        <p>
+          {new Date().toLocaleTimeString()} :: {message}
+        </p>
+        <button className="btn" disabled={isOpen}>
+          Order
+        </button>
+      </div>
     </footer>
   );
 }
