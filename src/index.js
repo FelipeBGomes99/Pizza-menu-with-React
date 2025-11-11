@@ -32,24 +32,24 @@ function Menu() {
 function Pizza({ pizza }) {
   console.log(pizza);
   return (
-    <div className="pizza">
+    <li className="pizza">
       <img src={pizza.photoName} alt={pizza.name} />
       <div>
         <h3>{pizza.name}</h3>
         <p>{pizza.ingredients}</p>
         <span>U${pizza.price}</span>
       </div>
-    </div>
+    </li>
   );
 }
 
 function PizzaList() {
   return (
-    <div className="pizzas">
+    <ul className="pizzas">
       {pizzaData.map((pizzaItem) => (
-        <Pizza pizza={pizzaItem} />
+        <Pizza pizza={pizzaItem} key={pizzaItem.name} />
       ))}
-    </div>
+    </ul>
   );
 }
 
